@@ -1,0 +1,2621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> — 5TXT</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #0f172a;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #60a5fa;
+      --ring: rgba(96,165,250,.35);
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 80% -100px, #1e293b 0%, transparent 60%),
+                  radial-gradient(800px 500px at -60px 150px, #0f172a 0%, transparent 55%),
+                  var(--bg);
+      color: var(--text);
+    }
+    header.global {
+      position: sticky; top: 0; z-index: 1000;
+      backdrop-filter: blur(10px);
+      background: linear-gradient(180deg, rgba(2,6,23,.8), rgba(2,6,23,.3));
+      border-bottom: 1px solid rgba(148,163,184,.15);
+      padding: 10px 16px;
+      display: flex; align-items: center; gap: 12px; justify-content: space-between;
+    }
+    header .brand { font-weight: 700; letter-spacing: .4px; color: var(--text); }
+    header .dots { display: flex; gap: 8px; align-items: center; }
+    header .dot { width: 10px; height: 10px; border-radius: 50%; background: #334155; }
+    header .dot:nth-child(1) { background: #ef4444; }
+    header .dot:nth-child(2) { background: #f59e0b; }
+    header .dot:nth-child(3) { background: #22c55e; }
+    header nav a {
+      color: var(--muted); text-decoration: none; margin-left: 12px; font-size: 14px;
+    }
+    header nav a:hover { color: var(--text); }
+    .container { width: min(1200px, 96vw); margin: 0 auto; }
+    .panel {
+      height: 100vh; padding: 16px 0 24px; display: grid; grid-template-rows: auto 1fr;
+      border-bottom: 1px solid rgba(148,163,184,.1);
+    }
+    .panel-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 0 12px; gap: 12px;
+    }
+    .panel-header .title { font-size: 16px; color: var(--muted); }
+    .panel-header .nav a {
+      display: inline-flex; width: 34px; height: 34px; align-items: center; justify-content: center;
+      border: 1px solid rgba(148,163,184,.2); border-radius: 10px; margin-left: 6px;
+      color: var(--text); text-decoration: none; font-weight: 600;
+      box-shadow: 0 0 0 0 rgba(96,165,250,0); transition: .2s ease;
+    }
+    .panel-header .nav a:hover { border-color: var(--accent); box-shadow: 0 0 0 6px var(--ring); }
+    iframe {
+      width: 100%; height: 100%; border: 1px solid rgba(148,163,184,.15); border-radius: 14px;
+      background: var(--card);
+      box-shadow: 0 10px 40px rgba(2,6,23,.55), inset 0 0 0 1px rgba(148,163,184,.06);
+    }
+    footer {
+      padding: 24px; text-align: center; color: var(--muted); font-size: 13px;
+    }
+  
+/* --- Unified layout & interactions injection --- */
+:root { scroll-behavior: smooth; }
+main.container { scroll-snap-type: y mandatory; }
+.panel { scroll-snap-align: start; }
+header nav a {
+  position: relative;
+  border: 1px solid rgba(148,163,184,.25);
+  border-radius: 10px;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background .2s ease;
+  background: rgba(148,163,184,.08);
+}
+header nav a:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 6px var(--ring);
+}
+header nav a:hover {
+  transform: translateY(-1px);
+  background: rgba(96,165,250,.12);
+  border-color: var(--accent);
+}
+header nav a:active { transform: translateY(0); }
+
+</style>
+</head>
+<body>
+  <header class="global container">
+    <div class="dots">
+      <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+    </div>
+    <div class="brand">Five Charts · One per Screen</div>
+    <nav>
+      <a href="#chart1">1</a><a href="#chart2">2</a><a href="#chart3">3</a><a href="#chart4">4</a><a href="#chart5">5</a>
+    </nav>
+  </header>
+  <main class="container">
+    
+    <section id="chart1" class="panel">
+      <div class="panel-header">
+        <div class="title">Chart 1 — 13 - .txt</div>
+        <div class="nav">
+          <a href="#chart1">1</a><a href="#chart2">2</a><a href="#chart3">3</a><a href="#chart4">4</a><a href="#chart5">5</a>
+        </div>
+      </div>
+      <iframe
+        title="chart-1"
+        loading="lazy"
+        referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin"
+        srcdoc="&lt;svg width=&quot;900&quot; height=&quot;700&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;
+  &lt;!--  --&gt;
+  &lt;defs&gt;
+    &lt;!--  --&gt;
+    &lt;linearGradient id=&quot;lineGradient&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;0%&quot;&gt;
+      &lt;stop offset=&quot;0%&quot; stop-color=&quot;#4361ee&quot; /&gt;
+      &lt;stop offset=&quot;100%&quot; stop-color=&quot;#3a0ca3&quot; /&gt;
+    &lt;/linearGradient&gt;
+    
+    &lt;!--  --&gt;
+    &lt;linearGradient id=&quot;areaGradient&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;0%&quot; y2=&quot;100%&quot;&gt;
+      &lt;stop offset=&quot;0%&quot; stop-color=&quot;#4cc9f0&quot; stop-opacity=&quot;0.2&quot; /&gt;
+      &lt;stop offset=&quot;100%&quot; stop-color=&quot;#4361ee&quot; stop-opacity=&quot;0.05&quot; /&gt;
+    &lt;/linearGradient&gt;
+    
+    &lt;!--  --&gt;
+    &lt;filter id=&quot;glow&quot; x=&quot;-50%&quot; y=&quot;-50%&quot; width=&quot;200%&quot; height=&quot;200%&quot;&gt;
+      &lt;feGaussianBlur stdDeviation=&quot;5&quot; result=&quot;blur&quot; /&gt;
+      &lt;feComposite in=&quot;SourceGraphic&quot; in2=&quot;blur&quot; operator=&quot;over&quot; /&gt;
+    &lt;/filter&gt;
+    
+    &lt;!--  --&gt;
+    &lt;filter id=&quot;buttonShadow&quot; x=&quot;-20%&quot; y=&quot;-20%&quot; width=&quot;140%&quot; height=&quot;140%&quot;&gt;
+      &lt;feDropShadow dx=&quot;0&quot; dy=&quot;3&quot; stdDeviation=&quot;4&quot; flood-opacity=&quot;0.2&quot; /&gt;
+    &lt;/filter&gt;
+  &lt;/defs&gt;
+  
+  &lt;!--  --&gt;
+  &lt;style&gt;
+    /*  */
+    * { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+    .axis { stroke: #e2e8f0; stroke-width: 1.5; }
+    .grid { stroke: #f1f5f9; stroke-width: 1; }
+    .data-line { fill: none; stroke: url(#lineGradient); stroke-width: 3; }
+    .area { fill: url(#areaGradient); }
+    
+    /*  */
+    .data-point { 
+      fill: #4cc9f0; 
+      r: 5; 
+      cursor: pointer;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+    }
+    .data-point:hover { 
+      r: 8; 
+      fill: #4361ee;
+      filter: url(#glow);
+    }
+    .data-point.active { 
+      r: 9; 
+      fill: #f72585;
+      filter: url(#glow);
+    }
+    .data-point.animating { 
+      fill: #7209b7; 
+      r: 10;
+      animation: pulse 1.2s ease-in-out;
+    }
+    
+    /*  */
+    .label { font-family: &#x27;Segoe UI&#x27;, Roboto, sans-serif; font-size: 13px; fill: #64748b; }
+    .title { font-family: &#x27;Segoe UI&#x27;, Roboto, sans-serif; font-size: 24px; font-weight: 600; fill: #1e293b; }
+    .axis-title { font-family: &#x27;Segoe UI&#x27;, Roboto, sans-serif; font-size: 14px; fill: #475569; font-weight: 500; }
+    .tooltip-text { font-family: &#x27;Segoe UI&#x27;, Roboto, sans-serif; font-size: 13px; fill: #ffffff; }
+    
+    /*  */
+    .button { cursor: pointer; }
+    .button rect { 
+      rx: 8; ry: 8; 
+      fill: #f8fafc; 
+      stroke: #e2e8f0;
+      filter: none;
+    }
+    .button:hover rect { 
+      fill: #f1f5f9; 
+      stroke: #cbd5e1;
+      filter: url(#buttonShadow);
+    }
+    .button.active rect { 
+      fill: #4361ee; 
+      stroke: #4361ee;
+    }
+    .button.active .button-text { fill: white; }
+    .button-text { 
+      font-family: &#x27;Segoe UI&#x27;, Roboto, sans-serif; 
+      font-size: 15px; 
+      font-weight: 500;
+      fill: #334155;
+      pointer-events: none;
+    }
+    
+    /*  */
+    .tooltip { 
+      opacity: 0; 
+      pointer-events: none;
+      transform: translateY(10px);
+    }
+    .tooltip-bg { 
+      rx: 8; ry: 8; 
+      fill: #1e293b; 
+      filter: drop-shadow(0 4px 12px rgba(0,0,0,0.15));
+    }
+    
+    /*  */
+    .highlight-line { 
+      stroke: #f72585; 
+      stroke-width: 2; 
+      stroke-dasharray: 4,4;
+      opacity: 0;
+    }
+    
+    /*  */
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+    
+    /*  */
+    .theme-indicator {
+      r: 6;
+      fill: #4cc9f0;
+      cursor: pointer;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+    }
+    .theme-indicator:hover {
+      r: 8;
+      transform: rotate(180deg);
+    }
+  &lt;/style&gt;
+  
+  &lt;!--  --&gt;
+  &lt;rect width=&quot;900&quot; height=&quot;700&quot; fill=&quot;#ffffff&quot; rx=&quot;12&quot; ry=&quot;12&quot; /&gt;
+  &lt;rect x=&quot;50&quot; y=&quot;80&quot; width=&quot;800&quot; height=&quot;520&quot; fill=&quot;#fafafa&quot; rx=&quot;8&quot; ry=&quot;8&quot; /&gt;
+  
+  &lt;!--  - Chart1  --&gt;
+  &lt;text x=&quot;450&quot; y=&quot;50&quot; text-anchor=&quot;middle&quot; class=&quot;title&quot;&gt;Chart1 Interactive Visualization&lt;/text&gt;
+  
+  &lt;!--  --&gt;
+  &lt;line x1=&quot;100&quot; y1=&quot;600&quot; x2=&quot;800&quot; y2=&quot;600&quot; class=&quot;axis&quot; /&gt;
+  &lt;line x1=&quot;100&quot; y1=&quot;160&quot; x2=&quot;100&quot; y2=&quot;600&quot; class=&quot;axis&quot; /&gt;
+  
+  &lt;!--  --&gt;
+  &lt;text x=&quot;450&quot; y=&quot;630&quot; text-anchor=&quot;middle&quot; class=&quot;axis-title&quot;&gt;Performance Metric&lt;/text&gt;
+  &lt;text x=&quot;70&quot; y=&quot;380&quot; text-anchor=&quot;middle&quot; transform=&quot;rotate(-90, 70, 380)&quot; class=&quot;axis-title&quot;&gt;Efficiency Score&lt;/text&gt;
+  
+  &lt;!--  -  --&gt;
+  &lt;g id=&quot;x-grid&quot;&gt;
+    &lt;line x1=&quot;100&quot; y1=&quot;550&quot; x2=&quot;800&quot; y2=&quot;550&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;100&quot; y1=&quot;500&quot; x2=&quot;800&quot; y2=&quot;500&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;100&quot; y1=&quot;450&quot; x2=&quot;800&quot; y2=&quot;450&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;100&quot; y1=&quot;400&quot; x2=&quot;800&quot; y2=&quot;400&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;100&quot; y1=&quot;350&quot; x2=&quot;800&quot; y2=&quot;350&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;100&quot; y1=&quot;300&quot; x2=&quot;800&quot; y2=&quot;300&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;100&quot; y1=&quot;250&quot; x2=&quot;800&quot; y2=&quot;250&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;100&quot; y1=&quot;200&quot; x2=&quot;800&quot; y2=&quot;200&quot; class=&quot;grid&quot; /&gt;
+  &lt;/g&gt;
+  
+  &lt;g id=&quot;y-grid&quot;&gt;
+    &lt;line x1=&quot;175&quot; y1=&quot;160&quot; x2=&quot;175&quot; y2=&quot;600&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;250&quot; y1=&quot;160&quot; x2=&quot;250&quot; y2=&quot;600&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;325&quot; y1=&quot;160&quot; x2=&quot;325&quot; y2=&quot;600&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;400&quot; y1=&quot;160&quot; x2=&quot;400&quot; y2=&quot;600&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;475&quot; y1=&quot;160&quot; x2=&quot;475&quot; y2=&quot;600&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;550&quot; y1=&quot;160&quot; x2=&quot;550&quot; y2=&quot;600&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;625&quot; y1=&quot;160&quot; x2=&quot;625&quot; y2=&quot;600&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;700&quot; y1=&quot;160&quot; x2=&quot;700&quot; y2=&quot;600&quot; class=&quot;grid&quot; /&gt;
+    &lt;line x1=&quot;775&quot; y1=&quot;160&quot; x2=&quot;775&quot; y2=&quot;600&quot; class=&quot;grid&quot; /&gt;
+  &lt;/g&gt;
+  
+  &lt;!--  --&gt;
+  &lt;path id=&quot;area&quot; class=&quot;area&quot; d=&quot;M100,600 L175,450 L250,500 L325,350 L400,400 L475,280 L550,320 L625,250 L700,300 L775,220 L800,270 L800,600 Z&quot; /&gt;
+  
+  &lt;!--  --&gt;
+  &lt;path id=&quot;data-line&quot; class=&quot;data-line&quot; d=&quot;M100,600 L175,450 L250,500 L325,350 L400,400 L475,280 L550,320 L625,250 L700,300 L775,220 L800,270&quot; /&gt;
+  
+  &lt;!-- （） --&gt;
+  &lt;line id=&quot;highlight-x&quot; class=&quot;highlight-line&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;600&quot; /&gt;
+  &lt;line id=&quot;highlight-y&quot; class=&quot;highlight-line&quot; x1=&quot;100&quot; y1=&quot;0&quot; x2=&quot;800&quot; y2=&quot;0&quot; /&gt;
+  
+  &lt;!--  --&gt;
+  &lt;g id=&quot;data-points&quot;&gt;
+    &lt;circle class=&quot;data-point&quot; cx=&quot;100&quot; cy=&quot;600&quot; data-x=&quot;0&quot; data-y=&quot;100&quot; /&gt;
+    &lt;circle class=&quot;data-point&quot; cx=&quot;175&quot; cy=&quot;450&quot; data-x=&quot;1&quot; data-y=&quot;75&quot; /&gt;
+    &lt;circle class=&quot;data-point&quot; cx=&quot;250&quot; cy=&quot;500&quot; data-x=&quot;2&quot; data-y=&quot;83&quot; /&gt;
+    &lt;circle class=&quot;data-point&quot; cx=&quot;325&quot; cy=&quot;350&quot; data-x=&quot;3&quot; data-y=&quot;58&quot; /&gt;
+    &lt;circle class=&quot;data-point&quot; cx=&quot;400&quot; cy=&quot;400&quot; data-x=&quot;4&quot; data-y=&quot;67&quot; /&gt;
+    &lt;circle class=&quot;data-point&quot; cx=&quot;475&quot; cy=&quot;280&quot; data-x=&quot;5&quot; data-y=&quot;47&quot; /&gt;
+    &lt;circle class=&quot;data-point&quot; cx=&quot;550&quot; cy=&quot;320&quot; data-x=&quot;6&quot; data-y=&quot;53&quot; /&gt;
+    &lt;circle class=&quot;data-point&quot; cx=&quot;625&quot; cy=&quot;250&quot; data-x=&quot;7&quot; data-y=&quot;42&quot; /&gt;
+    &lt;circle class=&quot;data-point&quot; cx=&quot;700&quot; cy=&quot;300&quot; data-x=&quot;8&quot; data-y=&quot;50&quot; /&gt;
+    &lt;circle class=&quot;data-point&quot; cx=&quot;775&quot; cy=&quot;220&quot; data-x=&quot;9&quot; data-y=&quot;37&quot; /&gt;
+    &lt;circle class=&quot;data-point&quot; cx=&quot;800&quot; cy=&quot;270&quot; data-x=&quot;10&quot; data-y=&quot;45&quot; /&gt;
+  &lt;/g&gt;
+  
+  &lt;!--  --&gt;
+  &lt;g id=&quot;x-ticks&quot;&gt;
+    &lt;line x1=&quot;100&quot; y1=&quot;595&quot; x2=&quot;100&quot; y2=&quot;605&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;100&quot; y=&quot;620&quot; text-anchor=&quot;middle&quot; class=&quot;label&quot;&gt;0&lt;/text&gt;
+    &lt;line x1=&quot;250&quot; y1=&quot;595&quot; x2=&quot;250&quot; y2=&quot;605&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;250&quot; y=&quot;620&quot; text-anchor=&quot;middle&quot; class=&quot;label&quot;&gt;2&lt;/text&gt;
+    &lt;line x1=&quot;400&quot; y1=&quot;595&quot; x2=&quot;400&quot; y2=&quot;605&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;400&quot; y=&quot;620&quot; text-anchor=&quot;middle&quot; class=&quot;label&quot;&gt;4&lt;/text&gt;
+    &lt;line x1=&quot;550&quot; y1=&quot;595&quot; x2=&quot;550&quot; y2=&quot;605&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;550&quot; y=&quot;620&quot; text-anchor=&quot;middle&quot; class=&quot;label&quot;&gt;6&lt;/text&gt;
+    &lt;line x1=&quot;700&quot; y1=&quot;595&quot; x2=&quot;700&quot; y2=&quot;605&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;700&quot; y=&quot;620&quot; text-anchor=&quot;middle&quot; class=&quot;label&quot;&gt;8&lt;/text&gt;
+    &lt;line x1=&quot;800&quot; y1=&quot;595&quot; x2=&quot;800&quot; y2=&quot;605&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;800&quot; y=&quot;620&quot; text-anchor=&quot;middle&quot; class=&quot;label&quot;&gt;10&lt;/text&gt;
+  &lt;/g&gt;
+  
+  &lt;g id=&quot;y-ticks&quot;&gt;
+    &lt;line x1=&quot;95&quot; y1=&quot;600&quot; x2=&quot;105&quot; y2=&quot;600&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;85&quot; y=&quot;603&quot; text-anchor=&quot;end&quot; class=&quot;label&quot;&gt;100&lt;/text&gt;
+    &lt;line x1=&quot;95&quot; y1=&quot;500&quot; x2=&quot;105&quot; y2=&quot;500&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;85&quot; y=&quot;503&quot; text-anchor=&quot;end&quot; class=&quot;label&quot;&gt;83&lt;/text&gt;
+    &lt;line x1=&quot;95&quot; y1=&quot;400&quot; x2=&quot;105&quot; y2=&quot;400&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;85&quot; y=&quot;403&quot; text-anchor=&quot;end&quot; class=&quot;label&quot;&gt;67&lt;/text&gt;
+    &lt;line x1=&quot;95&quot; y1=&quot;300&quot; x2=&quot;105&quot; y2=&quot;300&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;85&quot; y=&quot;303&quot; text-anchor=&quot;end&quot; class=&quot;label&quot;&gt;50&lt;/text&gt;
+    &lt;line x1=&quot;95&quot; y1=&quot;200&quot; x2=&quot;105&quot; y2=&quot;200&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;85&quot; y=&quot;203&quot; text-anchor=&quot;end&quot; class=&quot;label&quot;&gt;33&lt;/text&gt;
+    &lt;line x1=&quot;95&quot; y1=&quot;160&quot; x2=&quot;105&quot; y2=&quot;160&quot; class=&quot;axis&quot; /&gt;
+    &lt;text x=&quot;85&quot; y=&quot;163&quot; text-anchor=&quot;end&quot; class=&quot;label&quot;&gt;27&lt;/text&gt;
+  &lt;/g&gt;
+  
+  &lt;!--  --&gt;
+  &lt;g id=&quot;tooltip&quot; class=&quot;tooltip&quot;&gt;
+    &lt;rect id=&quot;tooltip-bg&quot; class=&quot;tooltip-bg&quot; width=&quot;120&quot; height=&quot;60&quot; /&gt;
+    &lt;text id=&quot;tooltip-title&quot; x=&quot;60&quot; y=&quot;25&quot; text-anchor=&quot;middle&quot; class=&quot;tooltip-text&quot; font-weight=&quot;600&quot;&gt;Data Point&lt;/text&gt;
+    &lt;text id=&quot;tooltip-x&quot; x=&quot;60&quot; y=&quot;45&quot; text-anchor=&quot;middle&quot; class=&quot;tooltip-text&quot;&gt;X: 0&lt;/text&gt;
+    &lt;text id=&quot;tooltip-y&quot; x=&quot;60&quot; y=&quot;65&quot; text-anchor=&quot;middle&quot; class=&quot;tooltip-text&quot;&gt;Y: 0&lt;/text&gt;
+  &lt;/g&gt;
+  
+  &lt;!--  -  y=70， --&gt;
+  &lt;g id=&quot;button-group&quot; transform=&quot;translate(600, 70)&quot;&gt;
+    &lt;!--  --&gt;
+    &lt;g id=&quot;animate-all-button&quot; class=&quot;button&quot;&gt;
+      &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;110&quot; height=&quot;36&quot; /&gt;
+      &lt;text x=&quot;55&quot; y=&quot;22&quot; text-anchor=&quot;middle&quot; class=&quot;button-text&quot;&gt;Animate All&lt;/text&gt;
+    &lt;/g&gt;
+    
+    &lt;!--  --&gt;
+    &lt;g id=&quot;reset-button&quot; class=&quot;button&quot; transform=&quot;translate(120, 0)&quot;&gt;
+      &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;100&quot; height=&quot;36&quot; /&gt;
+      &lt;text x=&quot;50&quot; y=&quot;22&quot; text-anchor=&quot;middle&quot; class=&quot;button-text&quot;&gt;Reset&lt;/text&gt;
+    &lt;/g&gt;
+    
+    &lt;!--  --&gt;
+    &lt;circle id=&quot;theme-toggle&quot; class=&quot;theme-indicator&quot; cx=&quot;240&quot; cy=&quot;18&quot; /&gt;
+  &lt;/g&gt;
+  
+  &lt;!--  --&gt;
+  &lt;script type=&quot;text/javascript&quot;&gt;&lt;![CDATA[
+    // 
+    const originalPoints = Array.from(document.querySelectorAll(&#x27;.data-point&#x27;)).map(circle =&gt; ({
+      cx: circle.getAttribute(&#x27;cx&#x27;),
+      cy: circle.getAttribute(&#x27;cy&#x27;),
+      fill: circle.getAttribute(&#x27;fill&#x27;),
+      r: circle.getAttribute(&#x27;r&#x27;)
+    }));
+    
+    const originalPath = document.getElementById(&#x27;data-line&#x27;).getAttribute(&#x27;d&#x27;);
+    const originalArea = document.getElementById(&#x27;area&#x27;).getAttribute(&#x27;d&#x27;);
+    
+    // 
+    const elements = {
+      dataPoints: document.querySelectorAll(&#x27;.data-point&#x27;),
+      tooltip: document.getElementById(&#x27;tooltip&#x27;),
+      tooltipX: document.getElementById(&#x27;tooltip-x&#x27;),
+      tooltipY: document.getElementById(&#x27;tooltip-y&#x27;),
+      dataLine: document.getElementById(&#x27;data-line&#x27;),
+      area: document.getElementById(&#x27;area&#x27;),
+      resetButton: document.getElementById(&#x27;reset-button&#x27;),
+      animateAllButton: document.getElementById(&#x27;animate-all-button&#x27;),
+      themeToggle: document.getElementById(&#x27;theme-toggle&#x27;),
+      highlightX: document.getElementById(&#x27;highlight-x&#x27;),
+      highlightY: document.getElementById(&#x27;highlight-y&#x27;)
+    };
+    
+    // 
+    let state = {
+      isAnimating: false,
+      activePoint: null,
+      isDarkTheme: false,
+      animationInterval: null
+    };
+    
+    // 
+    function initChart() {
+      // 
+      initialAnimation();
+      
+      // 
+      bindEvents();
+    }
+    
+    // 
+    function initialAnimation() {
+      // 
+      const lineLength = elements.dataLine.getTotalLength();
+      elements.dataLine.style.strokeDasharray = lineLength;
+      elements.dataLine.style.strokeDashoffset = lineLength;
+      
+      let start = null;
+      const duration = 2500;
+      
+      function animateLine(timestamp) {
+        if (!start) start = timestamp;
+        const progress = Math.min((timestamp - start) / duration, 1);
+        const offset = lineLength * (1 - progress);
+        
+        elements.dataLine.style.strokeDashoffset = offset;
+        
+        if (progress &lt; 1) {
+          requestAnimationFrame(animateLine);
+        } else {
+          elements.dataLine.style.strokeDasharray = &#x27;none&#x27;;
+          // 
+          animatePointsIn();
+        }
+      }
+      
+      requestAnimationFrame(animateLine);
+    }
+    
+    // 
+    function animatePointsIn() {
+      elements.dataPoints.forEach((point, index) =&gt; {
+        point.setAttribute(&#x27;opacity&#x27;, 0);
+        point.setAttribute(&#x27;transform&#x27;, &#x27;scale(0.5)&#x27;);
+        
+        setTimeout(() =&gt; {
+          point.setAttribute(&#x27;opacity&#x27;, 1);
+          point.setAttribute(&#x27;transform&#x27;, &#x27;scale(1)&#x27;);
+        }, 100 + index * 150);
+      });
+    }
+    
+    // 
+    function showTooltipAndHighlight(event, point) {
+      const x = point.getAttribute(&#x27;data-x&#x27;);
+      const y = point.getAttribute(&#x27;data-y&#x27;);
+      const cx = parseFloat(point.getAttribute(&#x27;cx&#x27;));
+      const cy = parseFloat(point.getAttribute(&#x27;cy&#x27;));
+      
+      // 
+      elements.tooltipX.textContent = `Performance: ${x}`;
+      elements.tooltipY.textContent = `Efficiency: ${y}%`;
+      
+      // （）
+      let tooltipX = cx + 15;
+      let tooltipY = cy - 30;
+      
+      if (tooltipX + 120 &gt; 900) tooltipX = cx - 135;
+      if (tooltipY &lt; 80) tooltipY = cy + 15;
+      
+      elements.tooltip.setAttribute(&#x27;transform&#x27;, `translate(${tooltipX}, ${tooltipY})`);
+      elements.tooltip.style.opacity = 1;
+      elements.tooltip.style.transform = &#x27;translateY(0)&#x27;;
+      
+      // 
+      elements.highlightX.setAttribute(&#x27;x1&#x27;, cx);
+      elements.highlightX.setAttribute(&#x27;x2&#x27;, cx);
+      elements.highlightX.setAttribute(&#x27;y1&#x27;, cy);
+      elements.highlightX.setAttribute(&#x27;y2&#x27;, 600);
+      elements.highlightX.style.opacity = 0.7;
+      
+      elements.highlightY.setAttribute(&#x27;x1&#x27;, 100);
+      elements.highlightY.setAttribute(&#x27;x2&#x27;, cx);
+      elements.highlightY.setAttribute(&#x27;y1&#x27;, cy);
+      elements.highlightY.setAttribute(&#x27;y2&#x27;, cy);
+      elements.highlightY.style.opacity = 0.7;
+      
+      // 
+      if (state.activePoint) {
+        state.activePoint.classList.remove(&#x27;active&#x27;);
+      }
+      point.classList.add(&#x27;active&#x27;);
+      state.activePoint = point;
+    }
+    
+    // 
+    function hideTooltipAndHighlight() {
+      elements.tooltip.style.opacity = 0;
+      elements.tooltip.style.transform = &#x27;translateY(10px)&#x27;;
+      
+      elements.highlightX.style.opacity = 0;
+      elements.highlightY.style.opacity = 0;
+      
+      if (state.activePoint) {
+        state.activePoint.classList.remove(&#x27;active&#x27;);
+        state.activePoint = null;
+      }
+    }
+    
+    // （）
+    function animatePoint(point) {
+      if (state.isAnimating) return;
+      
+      state.isAnimating = true;
+      const originalCy = parseFloat(point.getAttribute(&#x27;cy&#x27;));
+      const bounceHeight = 30 + Math.random() * 20;
+      
+      point.classList.add(&#x27;animating&#x27;);
+      
+      // 
+      let start = null;
+      const duration = 1500;
+      
+      function bounceStep(timestamp) {
+        if (!start) start = timestamp;
+        const progress = (timestamp - start) / duration;
+        
+        if (progress &lt; 1) {
+          // 
+          let cy;
+          if (progress &lt; 0.3) {
+            // 
+            cy = originalCy - bounceHeight * Math.sin(progress / 0.3 * Math.PI / 2);
+          } else if (progress &lt; 0.6) {
+            // 
+            cy = originalCy - bounceHeight * Math.sin((0.6 - progress) / 0.3 * Math.PI / 2);
+          } else if (progress &lt; 0.8) {
+            // （）
+            cy = originalCy - (bounceHeight * 0.6) * Math.sin((progress - 0.6) / 0.2 * Math.PI / 2);
+          } else {
+            // 
+            cy = originalCy - (bounceHeight * 0.6) * Math.sin((1 - progress) / 0.2 * Math.PI / 2);
+          }
+          
+          point.setAttribute(&#x27;cy&#x27;, cy);
+          updateLine();
+          requestAnimationFrame(bounceStep);
+        } else {
+          point.setAttribute(&#x27;cy&#x27;, originalCy);
+          point.classList.remove(&#x27;animating&#x27;);
+          state.isAnimating = false;
+          updateLine();
+        }
+      }
+      
+      requestAnimationFrame(bounceStep);
+    }
+    
+    // （）
+    function animateAllPoints() {
+      if (state.isAnimating) return;
+      
+      state.isAnimating = true;
+      toggleButtonActive(elements.animateAllButton, true);
+      
+      // ：，
+      const animateSequence = async () =&gt; {
+        for (let i = 0; i &lt; elements.dataPoints.length; i++) {
+          await new Promise(resolve =&gt; {
+            const point = elements.dataPoints[i];
+            const originalCy = parseFloat(point.getAttribute(&#x27;cy&#x27;));
+            const bounceHeight = 25 + Math.random() * 15;
+            
+            point.classList.add(&#x27;animating&#x27;);
+            
+            let start = null;
+            const duration = 800;
+            
+            function waveStep(timestamp) {
+              if (!start) start = timestamp;
+              const progress = (timestamp - start) / duration;
+              
+              if (progress &lt; 1) {
+                const cy = originalCy - bounceHeight * Math.sin(progress * Math.PI);
+                point.setAttribute(&#x27;cy&#x27;, cy);
+                updateLine();
+                requestAnimationFrame(waveStep);
+              } else {
+                point.setAttribute(&#x27;cy&#x27;, originalCy);
+                point.classList.remove(&#x27;animating&#x27;);
+                setTimeout(resolve, 50); // 
+              }
+            }
+            
+            requestAnimationFrame(waveStep);
+          });
+        }
+        
+        // 
+        state.isAnimating = false;
+        toggleButtonActive(elements.animateAllButton, false);
+        
+        // ：
+        setTimeout(() =&gt; {
+          if (!state.isAnimating) {
+            animateAllPointsReverse();
+          }
+        }, 500);
+      };
+      
+      animateSequence();
+    }
+    
+    // 
+    function animateAllPointsReverse() {
+      if (state.isAnimating) return;
+      
+      state.isAnimating = true;
+      
+      const animateReverseSequence = async () =&gt; {
+        for (let i = elements.dataPoints.length - 1; i &gt;= 0; i--) {
+          await new Promise(resolve =&gt; {
+            const point = elements.dataPoints[i];
+            const originalCy = parseFloat(point.getAttribute(&#x27;cy&#x27;));
+            const bounceHeight = 25 + Math.random() * 15;
+            
+            point.classList.add(&#x27;animating&#x27;);
+            
+            let start = null;
+            const duration = 800;
+            
+            function waveStep(timestamp) {
+              if (!start) start = timestamp;
+              const progress = (timestamp - start) / duration;
+              
+              if (progress &lt; 1) {
+                const cy = originalCy - bounceHeight * Math.sin(progress * Math.PI);
+                point.setAttribute(&#x27;cy&#x27;, cy);
+                updateLine();
+                requestAnimationFrame(waveStep);
+              } else {
+                point.setAttribute(&#x27;cy&#x27;, originalCy);
+                point.classList.remove(&#x27;animating&#x27;);
+                setTimeout(resolve, 50);
+              }
+            }
+            
+            requestAnimationFrame(waveStep);
+          });
+        }
+        
+        state.isAnimating = false;
+      };
+      
+      animateReverseSequence();
+    }
+    
+    // 
+    function toggleTheme() {
+      state.isDarkTheme = !state.isDarkTheme;
+      
+      // 
+      const bg = document.querySelector(&#x27;rect[width=&quot;900&quot;]&#x27;);
+      const chartBg = document.querySelector(&#x27;rect[x=&quot;50&quot;]&#x27;);
+      
+      if (state.isDarkTheme) {
+        bg.setAttribute(&#x27;fill&#x27;, &#x27;#1e293b&#x27;);
+        chartBg.setAttribute(&#x27;fill&#x27;, &#x27;#27374d&#x27;);
+        
+        // 
+        document.querySelectorAll(&#x27;.title&#x27;).forEach(el =&gt; el.setAttribute(&#x27;fill&#x27;, &#x27;#f8fafc&#x27;));
+        document.querySelectorAll(&#x27;.axis-title&#x27;).forEach(el =&gt; el.setAttribute(&#x27;fill&#x27;, &#x27;#e2e8f0&#x27;));
+        document.querySelectorAll(&#x27;.label&#x27;).forEach(el =&gt; el.setAttribute(&#x27;fill&#x27;, &#x27;#cbd5e1&#x27;));
+        
+        // 
+        document.querySelectorAll(&#x27;.axis&#x27;).forEach(el =&gt; el.setAttribute(&#x27;stroke&#x27;, &#x27;#334155&#x27;));
+        document.querySelectorAll(&#x27;.grid&#x27;).forEach(el =&gt; el.setAttribute(&#x27;stroke&#x27;, &#x27;#334155&#x27;));
+        
+        // 
+        document.querySelectorAll(&#x27;.button rect&#x27;).forEach(el =&gt; {
+          el.setAttribute(&#x27;fill&#x27;, &#x27;#334155&#x27;);
+          el.setAttribute(&#x27;stroke&#x27;, &#x27;#475569&#x27;);
+        });
+        document.querySelectorAll(&#x27;.button-text&#x27;).forEach(el =&gt; el.setAttribute(&#x27;fill&#x27;, &#x27;#e2e8f0&#x27;));
+        
+        // 
+        document.querySelector(&#x27;.tooltip-bg&#x27;).setAttribute(&#x27;fill&#x27;, &#x27;#0f172a&#x27;);
+      } else {
+        // 
+        bg.setAttribute(&#x27;fill&#x27;, &#x27;#ffffff&#x27;);
+        chartBg.setAttribute(&#x27;fill&#x27;, &#x27;#fafafa&#x27;);
+        
+        document.querySelectorAll(&#x27;.title&#x27;).forEach(el =&gt; el.setAttribute(&#x27;fill&#x27;, &#x27;#1e293b&#x27;));
+        document.querySelectorAll(&#x27;.axis-title&#x27;).forEach(el =&gt; el.setAttribute(&#x27;fill&#x27;, &#x27;#475569&#x27;));
+        document.querySelectorAll(&#x27;.label&#x27;).forEach(el =&gt; el.setAttribute(&#x27;fill&#x27;, &#x27;#64748b&#x27;));
+        
+        document.querySelectorAll(&#x27;.axis&#x27;).forEach(el =&gt; el.setAttribute(&#x27;stroke&#x27;, &#x27;#e2e8f0&#x27;));
+        document.querySelectorAll(&#x27;.grid&#x27;).forEach(el =&gt; el.setAttribute(&#x27;stroke&#x27;, &#x27;#f1f5f9&#x27;));
+        
+        document.querySelectorAll(&#x27;.button rect&#x27;).forEach(el =&gt; {
+          el.setAttribute(&#x27;fill&#x27;, &#x27;#f8fafc&#x27;);
+          el.setAttribute(&#x27;stroke&#x27;, &#x27;#e2e8f0&#x27;);
+        });
+        document.querySelectorAll(&#x27;.button-text&#x27;).forEach(el =&gt; el.setAttribute(&#x27;fill&#x27;, &#x27;#334155&#x27;));
+        
+        document.querySelector(&#x27;.tooltip-bg&#x27;).setAttribute(&#x27;fill&#x27;, &#x27;#1e293b&#x27;);
+      }
+      
+      // 
+      elements.themeToggle.style.transform = state.isDarkTheme ? &#x27;rotate(180deg)&#x27; : &#x27;rotate(0)&#x27;;
+    }
+    
+    // 
+    function updateLine() {
+      let pathData = &#x27;&#x27;;
+      let areaData = &#x27;M100,600 &#x27;;
+      
+      elements.dataPoints.forEach((point, index) =&gt; {
+        const cx = point.getAttribute(&#x27;cx&#x27;);
+        const cy = point.getAttribute(&#x27;cy&#x27;);
+        
+        pathData = index === 0 ? `M${cx},${cy} ` : `${pathData}L${cx},${cy} `;
+        areaData += `L${cx},${cy} `;
+      });
+      
+      areaData += &#x27;L800,600 Z&#x27;;
+      
+      elements.dataLine.setAttribute(&#x27;d&#x27;, pathData);
+      elements.area.setAttribute(&#x27;d&#x27;, areaData);
+    }
+    
+    // 
+    function resetChart() {
+      if (state.isAnimating) return;
+      
+      // （）
+      elements.dataPoints.forEach((point, index) =&gt; {
+        point.classList.remove(&#x27;active&#x27;, &#x27;animating&#x27;);
+        point.setAttribute(&#x27;transform&#x27;, &#x27;scale(1.2)&#x27;);
+        point.setAttribute(&#x27;opacity&#x27;, 0.7);
+        
+        setTimeout(() =&gt; {
+          point.setAttribute(&#x27;cx&#x27;, originalPoints[index].cx);
+          point.setAttribute(&#x27;cy&#x27;, originalPoints[index].cy);
+          point.setAttribute(&#x27;fill&#x27;, originalPoints[index].fill);
+          point.setAttribute(&#x27;r&#x27;, originalPoints[index].r);
+          point.setAttribute(&#x27;transform&#x27;, &#x27;scale(1)&#x27;);
+          point.setAttribute(&#x27;opacity&#x27;, 1);
+        }, 150 + index * 50);
+      });
+      
+      // 
+      elements.dataLine.setAttribute(&#x27;d&#x27;, originalPath);
+      elements.area.setAttribute(&#x27;d&#x27;, originalArea);
+      
+      // 
+      hideTooltipAndHighlight();
+      
+      // 
+      toggleButtonActive(elements.animateAllButton, false);
+    }
+    
+    // 
+    function toggleButtonActive(button, isActive) {
+      if (isActive) {
+        button.classList.add(&#x27;active&#x27;);
+      } else {
+        button.classList.remove(&#x27;active&#x27;);
+      }
+    }
+    
+    // 
+    function bindEvents() {
+      // 
+      elements.dataPoints.forEach(point =&gt; {
+        point.addEventListener(&#x27;mouseover&#x27;, (e) =&gt; showTooltipAndHighlight(e, point));
+        point.addEventListener(&#x27;mouseout&#x27;, hideTooltipAndHighlight);
+        point.addEventListener(&#x27;click&#x27;, () =&gt; animatePoint(point));
+      });
+      
+      // 
+      elements.resetButton.addEventListener(&#x27;click&#x27;, resetChart);
+      elements.animateAllButton.addEventListener(&#x27;click&#x27;, animateAllPoints);
+      elements.themeToggle.addEventListener(&#x27;click&#x27;, toggleTheme);
+      
+      // 
+      document.querySelector(&#x27;svg&#x27;).addEventListener(&#x27;click&#x27;, (e) =&gt; {
+        if (!e.target.closest(&#x27;.data-point&#x27;) &amp;&amp; !e.target.closest(&#x27;.button&#x27;) &amp;&amp; !e.target.closest(&#x27;.theme-indicator&#x27;)) {
+          hideTooltipAndHighlight();
+        }
+      });
+    }
+    
+    // 
+    initChart();
+  ]]&gt;&lt;/script&gt;
+&lt;/svg&gt;"
+      ></iframe>
+    </section>
+    
+    <section id="chart2" class="panel">
+      <div class="panel-header">
+        <div class="title">Chart 2 — 23 - .txt</div>
+        <div class="nav">
+          <a href="#chart1">1</a><a href="#chart2">2</a><a href="#chart3">3</a><a href="#chart4">4</a><a href="#chart5">5</a>
+        </div>
+      </div>
+      <iframe
+        title="chart-2"
+        loading="lazy"
+        referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin"
+        srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;Interactive Chart 2&lt;/title&gt;
+  &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+  &lt;link href=&quot;https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css&quot; rel=&quot;stylesheet&quot;&gt;
+  &lt;script src=&quot;https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js&quot;&gt;&lt;/script&gt;
+  
+  &lt;!-- Tailwind  --&gt;
+  &lt;script&gt;
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: &#x27;#3B82F6&#x27;,
+            secondary: &#x27;#10B981&#x27;,
+            accent: &#x27;#8B5CF6&#x27;,
+            neutral: &#x27;#1F2937&#x27;,
+            light: &#x27;#F3F4F6&#x27;
+          },
+          fontFamily: {
+            inter: [&#x27;Inter&#x27;, &#x27;sans-serif&#x27;],
+          },
+        },
+      }
+    }
+  &lt;/script&gt;
+  
+  &lt;style type=&quot;text/tailwindcss&quot;&gt;
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+      .btn-hover {
+        @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0;
+      }
+      .card-shadow {
+        @apply shadow-lg hover:shadow-xl transition-shadow duration-300;
+      }
+      .chart-container {
+        @apply relative w-full h-[400px] md:h-[500px] overflow-hidden rounded-xl;
+      }
+      .animated-bg {
+        background-size: 400% 400%;
+        animation: gradient 15s ease infinite;
+      }
+      @keyframes gradient {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body class=&quot;bg-gradient-to-br from-gray-50 to-gray-100 min-h-screen font-inter text-neutral&quot;&gt;
+  &lt;div class=&quot;container mx-auto px-4 py-8 max-w-6xl&quot;&gt;
+    &lt;!--  --&gt;
+    &lt;div class=&quot;text-center mb-8&quot;&gt;
+      &lt;h1 class=&quot;text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-neutral mb-2 tracking-tight&quot;&gt;Chart 2&lt;/h1&gt;
+      &lt;p class=&quot;text-gray-600 max-w-2xl mx-auto&quot;&gt;Interactive data visualization with enhanced animations and controls&lt;/p&gt;
+    &lt;/div&gt;
+    
+    &lt;!--  --&gt;
+    &lt;div class=&quot;bg-white rounded-2xl card-shadow p-6 md:p-8 mb-8&quot;&gt;
+      &lt;!--  --&gt;
+      &lt;div class=&quot;chart-container bg-light p-4 mb-6&quot;&gt;
+        &lt;canvas id=&quot;interactiveChart&quot;&gt;&lt;/canvas&gt;
+      &lt;/div&gt;
+      
+      &lt;!--  --&gt;
+      &lt;div class=&quot;flex flex-wrap gap-4 justify-center&quot;&gt;
+        &lt;button id=&quot;animateAll&quot; class=&quot;bg-primary text-white px-6 py-3 rounded-lg btn-hover flex items-center gap-2&quot;&gt;
+          &lt;i class=&quot;fa fa-play-circle&quot;&gt;&lt;/i&gt;
+          &lt;span&gt;Animate All&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;button id=&quot;interactiveBtn&quot; class=&quot;bg-accent text-white px-6 py-3 rounded-lg btn-hover flex items-center gap-2&quot;&gt;
+          &lt;i class=&quot;fa fa-hand-pointer-o&quot;&gt;&lt;/i&gt;
+          &lt;span&gt;Interactive Mode&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;button id=&quot;originalView&quot; class=&quot;bg-secondary text-white px-6 py-3 rounded-lg btn-hover flex items-center gap-2&quot;&gt;
+          &lt;i class=&quot;fa fa-image&quot;&gt;&lt;/i&gt;
+          &lt;span&gt;Original View&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;button id=&quot;resetBtn&quot; class=&quot;bg-neutral text-white px-6 py-3 rounded-lg btn-hover flex items-center gap-2&quot;&gt;
+          &lt;i class=&quot;fa fa-refresh&quot;&gt;&lt;/i&gt;
+          &lt;span&gt;Reset&lt;/span&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;!--  --&gt;
+    &lt;div class=&quot;bg-white rounded-xl p-6 card-shadow mb-8&quot;&gt;
+      &lt;h2 class=&quot;text-xl font-semibold mb-3 flex items-center gap-2&quot;&gt;
+        &lt;i class=&quot;fa fa-info-circle text-primary&quot;&gt;&lt;/i&gt;
+        Chart Information
+      &lt;/h2&gt;
+      &lt;p class=&quot;text-gray-600&quot;&gt;This interactive chart displays comparative data trends with multiple visualization options. Use the control buttons to explore different animations and views.&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;script&gt;
+    // DOM
+    document.addEventListener(&#x27;DOMContentLoaded&#x27;, function() {
+      // 
+      const initialData = {
+        labels: [&#x27;Jan&#x27;, &#x27;Feb&#x27;, &#x27;Mar&#x27;, &#x27;Apr&#x27;, &#x27;May&#x27;, &#x27;Jun&#x27;, &#x27;Jul&#x27;, &#x27;Aug&#x27;, &#x27;Sep&#x27;, &#x27;Oct&#x27;, &#x27;Nov&#x27;, &#x27;Dec&#x27;],
+        datasets: [
+          {
+            label: &#x27;Dataset A&#x27;,
+            data: [65, 59, 80, 81, 56, 55, 72, 78, 60, 85, 90, 95],
+            borderColor: &#x27;#3B82F6&#x27;,
+            backgroundColor: &#x27;rgba(59, 130, 246, 0.1)&#x27;,
+            tension: 0.4,
+            fill: true,
+            borderWidth: 3,
+            pointBackgroundColor: &#x27;#3B82F6&#x27;,
+            pointRadius: 4,
+            pointHoverRadius: 7
+          },
+          {
+            label: &#x27;Dataset B&#x27;,
+            data: [28, 48, 40, 19, 86, 27, 50, 65, 75, 55, 40, 60],
+            borderColor: &#x27;#10B981&#x27;,
+            backgroundColor: &#x27;rgba(16, 185, 129, 0.1)&#x27;,
+            tension: 0.4,
+            fill: true,
+            borderWidth: 3,
+            pointBackgroundColor: &#x27;#10B981&#x27;,
+            pointRadius: 4,
+            pointHoverRadius: 7
+          }
+        ]
+      };
+      
+      // 
+      const interactiveData = {
+        labels: [&#x27;Jan&#x27;, &#x27;Feb&#x27;, &#x27;Mar&#x27;, &#x27;Apr&#x27;, &#x27;May&#x27;, &#x27;Jun&#x27;, &#x27;Jul&#x27;, &#x27;Aug&#x27;, &#x27;Sep&#x27;, &#x27;Oct&#x27;, &#x27;Nov&#x27;, &#x27;Dec&#x27;],
+        datasets: [
+          {
+            label: &#x27;Dataset A&#x27;,
+            data: [65, 59, 80, 81, 56, 55, 72, 78, 60, 85, 90, 95],
+            backgroundColor: &#x27;#3B82F6&#x27;,
+            borderRadius: 6
+          },
+          {
+            label: &#x27;Dataset B&#x27;,
+            data: [28, 48, 40, 19, 86, 27, 50, 65, 75, 55, 40, 60],
+            backgroundColor: &#x27;#10B981&#x27;,
+            borderRadius: 6
+          }
+        ]
+      };
+      
+      // 
+      const initialConfig = {
+        type: &#x27;line&#x27;,
+        data: initialData,
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          animation: {
+            duration: 0
+          },
+          plugins: {
+            legend: {
+              position: &#x27;top&#x27;,
+              labels: {
+                font: {
+                  size: 14
+                },
+                usePointStyle: true,
+                padding: 20
+              }
+            },
+            tooltip: {
+              backgroundColor: &#x27;rgba(255, 255, 255, 0.9)&#x27;,
+              titleColor: &#x27;#1F2937&#x27;,
+              bodyColor: &#x27;#1F2937&#x27;,
+              borderColor: &#x27;rgba(0, 0, 0, 0.1)&#x27;,
+              borderWidth: 1,
+              padding: 12,
+              boxPadding: 6,
+              usePointStyle: true,
+              callbacks: {
+                label: function(context) {
+                  return `${context.dataset.label}: ${context.raw}`;
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              grid: {
+                display: false
+              },
+              ticks: {
+                font: {
+                  size: 12
+                }
+              }
+            },
+            y: {
+              beginAtZero: true,
+              grid: {
+                color: &#x27;rgba(0, 0, 0, 0.05)&#x27;
+              },
+              ticks: {
+                font: {
+                  size: 12
+                },
+                padding: 10
+              }
+            }
+          },
+          interaction: {
+            mode: &#x27;index&#x27;,
+            intersect: false
+          }
+        }
+      };
+      
+      // 
+      const interactiveConfig = {
+        type: &#x27;bar&#x27;,
+        data: interactiveData,
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          animation: {
+            duration: 1000,
+            easing: &#x27;easeOutQuart&#x27;
+          },
+          plugins: {
+            legend: {
+              position: &#x27;top&#x27;,
+              labels: {
+                font: {
+                  size: 14
+                },
+                usePointStyle: true,
+                padding: 20
+              }
+            },
+            tooltip: {
+              backgroundColor: &#x27;rgba(255, 255, 255, 0.9)&#x27;,
+              titleColor: &#x27;#1F2937&#x27;,
+              bodyColor: &#x27;#1F2937&#x27;,
+              borderColor: &#x27;rgba(0, 0, 0, 0.1)&#x27;,
+              borderWidth: 1,
+              padding: 12,
+              boxPadding: 6
+            }
+          },
+          scales: {
+            x: {
+              grid: {
+                display: false
+              },
+              ticks: {
+                font: {
+                  size: 12
+                }
+              }
+            },
+            y: {
+              beginAtZero: true,
+              grid: {
+                color: &#x27;rgba(0, 0, 0, 0.05)&#x27;
+              },
+              ticks: {
+                font: {
+                  size: 12
+                },
+                padding: 10
+              }
+            }
+          }
+        }
+      };
+      
+      // 
+      const ctx = document.getElementById(&#x27;interactiveChart&#x27;).getContext(&#x27;2d&#x27;);
+      let chart = new Chart(ctx, initialConfig);
+      
+      // 
+      const originalConfig = JSON.parse(JSON.stringify(initialConfig));
+      
+      // 
+      const buttons = document.querySelectorAll(&#x27;button&#x27;);
+      buttons.forEach(button =&gt; {
+        button.addEventListener(&#x27;click&#x27;, function() {
+          this.classList.add(&#x27;scale-95&#x27;);
+          setTimeout(() =&gt; {
+            this.classList.remove(&#x27;scale-95&#x27;);
+          }, 200);
+        });
+      });
+      
+      // Animate All 
+      document.getElementById(&#x27;animateAll&#x27;).addEventListener(&#x27;click&#x27;, function() {
+        // 
+        const chartContainer = document.querySelector(&#x27;.chart-container&#x27;);
+        chartContainer.classList.add(&#x27;animate-pulse&#x27;);
+        
+        // 
+        const newData = {
+          datasets: [
+            {
+              data: initialData.datasets[0].data.map(value =&gt; value * (0.8 + Math.random() * 0.4))
+            },
+            {
+              data: initialData.datasets[1].data.map(value =&gt; value * (0.8 + Math.random() * 0.4))
+            }
+          ]
+        };
+        
+        chart.update();
+        chart.data = { ...initialData, ...newData };
+        chart.options.animation = {
+          duration: 2000,
+          easing: &#x27;easeOutElastic&#x27;
+        };
+        chart.update();
+        
+        // 
+        setTimeout(() =&gt; {
+          chartContainer.classList.remove(&#x27;animate-pulse&#x27;);
+        }, 1000);
+      });
+      
+      // 
+      document.getElementById(&#x27;interactiveBtn&#x27;).addEventListener(&#x27;click&#x27;, function() {
+        const chartContainer = document.querySelector(&#x27;.chart-container&#x27;);
+        chartContainer.classList.add(&#x27;opacity-0&#x27;);
+        
+        setTimeout(() =&gt; {
+          // 
+          chart.destroy();
+          chart = new Chart(ctx, interactiveConfig);
+          chartContainer.classList.remove(&#x27;opacity-0&#x27;);
+          chartContainer.classList.add(&#x27;transition-opacity&#x27;, &#x27;duration-500&#x27;);
+        }, 300);
+      });
+      
+      // 
+      document.getElementById(&#x27;originalView&#x27;).addEventListener(&#x27;click&#x27;, function() {
+        const chartContainer = document.querySelector(&#x27;.chart-container&#x27;);
+        chartContainer.classList.add(&#x27;opacity-0&#x27;);
+        
+        setTimeout(() =&gt; {
+          // 
+          chart.destroy();
+          chart = new Chart(ctx, originalConfig);
+          chartContainer.classList.remove(&#x27;opacity-0&#x27;);
+        }, 300);
+      });
+      
+      // 
+      document.getElementById(&#x27;resetBtn&#x27;).addEventListener(&#x27;click&#x27;, function() {
+        // 
+        this.querySelector(&#x27;i&#x27;).classList.add(&#x27;fa-spin&#x27;);
+        
+        // 
+        chart.destroy();
+        chart = new Chart(ctx, initialConfig);
+        
+        // 
+        setTimeout(() =&gt; {
+          this.querySelector(&#x27;i&#x27;).classList.remove(&#x27;fa-spin&#x27;);
+        }, 800);
+      });
+      
+      // 
+      ctx.canvas.addEventListener(&#x27;mousemove&#x27;, function(e) {
+        if (chart.config.type === &#x27;line&#x27;) {
+          const points = chart.getElementsAtEventForMode(
+            e,
+            &#x27;nearest&#x27;,
+            { intersect: true },
+            false
+          );
+          
+          if (points.length) {
+            const firstPoint = points[0];
+            const datasetIndex = firstPoint.datasetIndex;
+            const index = firstPoint.index;
+            
+            // 
+            chart.data.datasets.forEach((dataset, i) =&gt; {
+              dataset.pointRadius = i === datasetIndex ? 6 : 4;
+              dataset.pointHoverRadius = 8;
+            });
+            chart.update(&#x27;none&#x27;);
+          } else {
+            // 
+            chart.data.datasets.forEach(dataset =&gt; {
+              dataset.pointRadius = 4;
+            });
+            chart.update(&#x27;none&#x27;);
+          }
+        }
+      });
+    });
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;"
+      ></iframe>
+    </section>
+    
+    <section id="chart3" class="panel">
+      <div class="panel-header">
+        <div class="title">Chart 3 — 33 - .txt</div>
+        <div class="nav">
+          <a href="#chart1">1</a><a href="#chart2">2</a><a href="#chart3">3</a><a href="#chart4">4</a><a href="#chart5">5</a>
+        </div>
+      </div>
+      <iframe
+        title="chart-3"
+        loading="lazy"
+        referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin"
+        srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Chart 4 (frequency) - D3.js Implementation&lt;/title&gt;
+    &lt;script src=&quot;https://d3js.org/d3.v7.min.js&quot;&gt;&lt;/script&gt;
+    &lt;style&gt;
+        * {
+            box-sizing: border-box;
+            font-family: &#x27;Segoe UI&#x27;, Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            margin: 0;
+            padding: 2rem;
+        }
+        
+        .chart-container {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .chart-title {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-weight: 600;
+        }
+        
+        .controls {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .btn {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+        
+        .btn.reset {
+            background-color: #95a5a6;
+        }
+        
+        .btn.reset:hover {
+            background-color: #7f8c8d;
+        }
+        
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .legend-item {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            padding: 0.3rem 0.6rem;
+            border-radius: 4px;
+        }
+        
+        .legend-item:hover {
+            background-color: #f0f4f8;
+        }
+        
+        .legend-color {
+            width: 15px;
+            height: 15px;
+            margin-right: 8px;
+            border-radius: 3px;
+        }
+        
+        .axis-label {
+            font-size: 0.9rem;
+            fill: #7f8c8d;
+            text-anchor: middle;
+        }
+        
+        .tooltip {
+            position: absolute;
+            background-color: rgba(44, 62, 80, 0.9);
+            color: white;
+            padding: 0.6rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+            z-index: 100;
+        }
+        
+        .grid line {
+            stroke: #eaeaea;
+            stroke-dasharray: 3, 3;
+        }
+        
+        .grid path {
+            stroke-width: 0;
+        }
+        
+        .note {
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            margin-top: 1.5rem;
+            font-style: italic;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class=&quot;chart-container&quot;&gt;
+        &lt;h2 class=&quot;chart-title&quot;&gt;Chart 4 (frequency)&lt;/h2&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;button class=&quot;btn interactive&quot;&gt;Interactive View&lt;/button&gt;
+            &lt;button class=&quot;btn reset&quot;&gt;Reset to Original&lt;/button&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;legend&quot;&gt;&lt;/div&gt;
+        &lt;svg class=&quot;chart&quot;&gt;&lt;/svg&gt;
+        &lt;div class=&quot;note&quot;&gt;Note that the values are not to be exactly replicated&lt;/div&gt;
+        &lt;div class=&quot;tooltip&quot;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;script&gt;
+        // 
+        const margin = { top: 20, right: 30, bottom: 50, left: 60 };
+        const width = document.querySelector(&#x27;.chart-container&#x27;).clientWidth - margin.left - margin.right;
+        const height = 500 - margin.top - margin.bottom;
+
+        // SVG
+        const svg = d3.select(&#x27;.chart&#x27;)
+            .attr(&#x27;width&#x27;, width + margin.left + margin.right)
+            .attr(&#x27;height&#x27;, height + margin.top + margin.bottom)
+            .append(&#x27;g&#x27;)
+            .attr(&#x27;transform&#x27;, `translate(${margin.left}, ${margin.top})`);
+
+        // 
+        const models = [
+            { name: &#x27;Set model&#x27;, color: &#x27;#4ECDC4&#x27; },
+            { name: &#x27;Sequence model&#x27;, color: &#x27;#FF6B6B&#x27; },
+            { name: &#x27;Vector model&#x27;, color: &#x27;#45B7D1&#x27; },
+            { name: &#x27;End-to-end&#x27;, color: &#x27;#FFA07A&#x27; }
+        ];
+
+        //  (1980-2020)
+        const years = Array.from({ length: 41 }, (_, i) =&gt; 1980 + i);
+        
+        // 
+        const generateData = () =&gt; {
+            return models.map(model =&gt; {
+                const values = years.map(year =&gt; {
+                    let value = 0;
+                    
+                    // 
+                    if (model.name === &#x27;Set model&#x27;) {
+                        // ，，
+                        if (year &lt; 1990) value = Math.random() * 1.5;
+                        else if (year &lt; 2010) value = Math.random() * 0.8;
+                        else value = Math.random() * 1.2;
+                    } else if (model.name === &#x27;Sequence model&#x27;) {
+                        // 90，
+                        if (year &lt; 1990) value = 0;
+                        else if (year &lt; 1995) value = Math.random() * 1.5;
+                        else if (year &lt; 2010) value = Math.random() * 2;
+                        else value = 1 + Math.random() * 3;
+                    } else if (model.name === &#x27;Vector model&#x27;) {
+                        // 2000，
+                        if (year &lt; 2000) value = 0;
+                        else if (year &lt; 2010) value = Math.random() * 2;
+                        else value = 2 + Math.random() * 3;
+                    } else if (model.name === &#x27;End-to-end&#x27;) {
+                        // ，2015
+                        if (year &lt; 2005) value = 0;
+                        else if (year &lt; 2010) value = Math.random() * 1;
+                        else if (year &lt; 2015) value = 2 + Math.random() * 3;
+                        else value = 5 + Math.random() * 4;
+                    }
+                    
+                    return { year, value };
+                });
+                
+                return {
+                    name: model.name,
+                    color: model.color,
+                    values: values
+                };
+            });
+        };
+
+        // 
+        let data = generateData();
+        let originalData = JSON.parse(JSON.stringify(data));
+        let activeModels = models.map(m =&gt; m.name);
+        let isInteractiveMode = false;
+
+        // 
+        const x = d3.scaleLinear()
+            .domain(d3.extent(years))
+            .range([0, width]);
+
+        const y = d3.scaleLinear()
+            .domain([0, 10])
+            .range([height, 0]);
+
+        // 
+        const xAxis = d3.axisBottom(x)
+            .tickFormat(d3.format(&#x27;d&#x27;))
+            .ticks(10);
+
+        const yAxis = d3.axisLeft(y)
+            .ticks(5);
+
+        // 
+        const xGrid = d3.axisBottom(x)
+            .tickFormat(&#x27;&#x27;)
+            .ticks(10)
+            .tickSize(-height);
+
+        const yGrid = d3.axisLeft(y)
+            .tickFormat(&#x27;&#x27;)
+            .ticks(5)
+            .tickSize(-width);
+
+        // SVG
+        svg.append(&#x27;g&#x27;)
+            .attr(&#x27;class&#x27;, &#x27;grid x-grid&#x27;)
+            .attr(&#x27;transform&#x27;, `translate(0, ${height})`)
+            .call(xGrid);
+
+        svg.append(&#x27;g&#x27;)
+            .attr(&#x27;class&#x27;, &#x27;grid y-grid&#x27;)
+            .call(yGrid);
+
+        // SVG
+        svg.append(&#x27;g&#x27;)
+            .attr(&#x27;class&#x27;, &#x27;x-axis&#x27;)
+            .attr(&#x27;transform&#x27;, `translate(0, ${height})`)
+            .call(xAxis);
+
+        svg.append(&#x27;g&#x27;)
+            .attr(&#x27;class&#x27;, &#x27;y-axis&#x27;)
+            .call(yAxis);
+
+        // 
+        svg.append(&#x27;text&#x27;)
+            .attr(&#x27;class&#x27;, &#x27;axis-label&#x27;)
+            .attr(&#x27;x&#x27;, width / 2)
+            .attr(&#x27;y&#x27;, height + margin.bottom - 10)
+            .text(&#x27;Year&#x27;);
+
+        svg.append(&#x27;text&#x27;)
+            .attr(&#x27;class&#x27;, &#x27;axis-label&#x27;)
+            .attr(&#x27;transform&#x27;, &#x27;rotate(-90)&#x27;)
+            .attr(&#x27;x&#x27;, -height / 2)
+            .attr(&#x27;y&#x27;, -margin.left + 15)
+            .text(&#x27;Frequency&#x27;);
+
+        // 
+        const legend = d3.select(&#x27;.legend&#x27;);
+        
+        models.forEach(model =&gt; {
+            const item = legend.append(&#x27;div&#x27;)
+                .attr(&#x27;class&#x27;, &#x27;legend-item&#x27;)
+                .attr(&#x27;data-model&#x27;, model.name)
+                .on(&#x27;click&#x27;, function() {
+                    const modelName = d3.select(this).attr(&#x27;data-model&#x27;);
+                    const index = activeModels.indexOf(modelName);
+                    
+                    if (index === -1) {
+                        activeModels.push(modelName);
+                        d3.select(this).style(&#x27;opacity&#x27;, 1);
+                    } else {
+                        activeModels.splice(index, 1);
+                        d3.select(this).style(&#x27;opacity&#x27;, 0.5);
+                    }
+                    
+                    updateChart();
+                });
+            
+            item.append(&#x27;div&#x27;)
+                .attr(&#x27;class&#x27;, &#x27;legend-color&#x27;)
+                .style(&#x27;background-color&#x27;, model.color);
+            
+            item.append(&#x27;span&#x27;)
+                .text(model.name);
+        });
+
+        // 
+        const area = d3.area()
+            .x(d =&gt; x(d.year))
+            .y0(height)
+            .y1(d =&gt; y(d.value))
+            .curve(d3.curveMonotoneX);
+
+        // 
+        svg.append(&#x27;g&#x27;).attr(&#x27;class&#x27;, &#x27;areas&#x27;);
+
+        // 
+        function updateChart() {
+            const filteredData = data.filter(d =&gt; activeModels.includes(d.name));
+            
+            // 
+            const areas = svg.select(&#x27;.areas&#x27;)
+                .selectAll(&#x27;path&#x27;)
+                .data(filteredData, d =&gt; d.name);
+            
+            // 
+            areas.exit()
+                .transition()
+                .duration(700)
+                .attr(&#x27;opacity&#x27;, 0)
+                .remove();
+            
+            // 
+            const newAreas = areas.enter()
+                .append(&#x27;path&#x27;)
+                .attr(&#x27;fill&#x27;, d =&gt; d.color)
+                .attr(&#x27;opacity&#x27;, 0.7)
+                .attr(&#x27;d&#x27;, d =&gt; area(d.values))
+                .attr(&#x27;stroke&#x27;, d =&gt; d.color)
+                .attr(&#x27;stroke-width&#x27;, 1.5)
+                .on(&#x27;mousemove&#x27;, function(event, d) {
+                    // 
+                    const year = Math.round(x.invert(event.offsetX));
+                    const valueObj = d.values.find(v =&gt; v.year === year);
+                    
+                    if (valueObj) {
+                        const tooltip = d3.select(&#x27;.tooltip&#x27;);
+                        tooltip.html(`
+                            &lt;strong&gt;${d.name}&lt;/strong&gt;&lt;br&gt;
+                            Year: ${year}&lt;br&gt;
+                            Frequency: ${valueObj.value.toFixed(1)}
+                        `)
+                        .style(&#x27;left&#x27;, (event.pageX + 10) + &#x27;px&#x27;)
+                        .style(&#x27;top&#x27;, (event.pageY - 20) + &#x27;px&#x27;)
+                        .style(&#x27;opacity&#x27;, 1);
+                    }
+                })
+                .on(&#x27;mouseout&#x27;, function() {
+                    d3.select(&#x27;.tooltip&#x27;)
+                        .style(&#x27;opacity&#x27;, 0);
+                });
+            
+            // 
+            newAreas.merge(areas)
+                .transition()
+                .duration(700)
+                .attr(&#x27;d&#x27;, d =&gt; area(d.values))
+                .attr(&#x27;fill&#x27;, d =&gt; d.color)
+                .attr(&#x27;stroke&#x27;, d =&gt; d.color);
+        }
+
+        // 
+        d3.select(&#x27;.interactive&#x27;).on(&#x27;click&#x27;, function() {
+            isInteractiveMode = true;
+            
+            // 
+            const interactiveData = JSON.parse(JSON.stringify(originalData));
+            
+            interactiveData.forEach(model =&gt; {
+                model.values.forEach(d =&gt; {
+                    if (model.name === &#x27;End-to-end&#x27; &amp;&amp; d.year &gt;= 2010) {
+                        d.value = Math.min(10, d.value * 1.3); // End-to-end
+                    } else if (model.name === &#x27;Vector model&#x27; &amp;&amp; d.year &gt;= 2005) {
+                        d.value = Math.min(8, d.value * 1.2); // Vector model
+                    } else if (model.name === &#x27;Set model&#x27;) {
+                        d.value = d.value * 0.8; // Set model
+                    }
+                });
+            });
+            
+            data = interactiveData;
+            
+            // 
+            svg.selectAll(&#x27;.areas path&#x27;)
+                .transition()
+                .duration(1200)
+                .ease(d3.easeElasticOut)
+                .attr(&#x27;d&#x27;, d =&gt; area(data.find(m =&gt; m.name === d.name).values))
+                .attr(&#x27;opacity&#x27;, 0.85);
+                
+            // 
+            d3.select(this).style(&#x27;background-color&#x27;, &#x27;#27ae60&#x27;);
+            d3.select(&#x27;.reset&#x27;).style(&#x27;background-color&#x27;, &#x27;#95a5a6&#x27;);
+        });
+
+        // 
+        d3.select(&#x27;.reset&#x27;).on(&#x27;click&#x27;, function() {
+            isInteractiveMode = false;
+            data = JSON.parse(JSON.stringify(originalData));
+            activeModels = models.map(m =&gt; m.name);
+            
+            // 
+            d3.selectAll(&#x27;.legend-item&#x27;)
+                .style(&#x27;opacity&#x27;, 1);
+            
+            // 
+            svg.selectAll(&#x27;.areas path&#x27;)
+                .transition()
+                .duration(1000)
+                .ease(d3.easeCubicOut)
+                .attr(&#x27;d&#x27;, d =&gt; area(data.find(m =&gt; m.name === d.name).values))
+                .attr(&#x27;opacity&#x27;, 0.7);
+                
+            // 
+            d3.select(this).style(&#x27;background-color&#x27;, &#x27;#27ae60&#x27;);
+            d3.select(&#x27;.interactive&#x27;).style(&#x27;background-color&#x27;, &#x27;#3498db&#x27;);
+        });
+
+        // 
+        updateChart();
+
+        // 
+        window.addEventListener(&#x27;resize&#x27;, function() {
+            const newWidth = document.querySelector(&#x27;.chart-container&#x27;).clientWidth - margin.left - margin.right;
+            
+            // 
+            x.range([0, newWidth]);
+            
+            // 
+            svg.select(&#x27;.x-axis&#x27;)
+                .call(xAxis);
+                
+            svg.select(&#x27;.x-grid&#x27;)
+                .call(xGrid);
+                
+            // 
+            svg.selectAll(&#x27;.areas path&#x27;)
+                .attr(&#x27;d&#x27;, d =&gt; area(d.values));
+                
+            // SVG
+            d3.select(&#x27;.chart&#x27;)
+                .attr(&#x27;width&#x27;, newWidth + margin.left + margin.right);
+        });
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;"
+      ></iframe>
+    </section>
+    
+    <section id="chart4" class="panel">
+      <div class="panel-header">
+        <div class="title">Chart 4 — 44 - .txt</div>
+        <div class="nav">
+          <a href="#chart1">1</a><a href="#chart2">2</a><a href="#chart3">3</a><a href="#chart4">4</a><a href="#chart5">5</a>
+        </div>
+      </div>
+      <iframe
+        title="chart-4"
+        loading="lazy"
+        referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin"
+        srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Interactive Venn Diagram&lt;/title&gt;
+    &lt;script src=&quot;https://d3js.org/d3.v7.min.js&quot;&gt;&lt;/script&gt;
+    &lt;style&gt;
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #f0f4f8;
+            margin: 20px;
+        }
+        
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .venn-container {
+            width: 700px;
+            height: 600px;
+            position: relative;
+        }
+        
+        .circle {
+            stroke: white;
+            stroke-width: 2px;
+            opacity: 0.7;
+            transition: all 0.5s ease;
+        }
+        
+        .circle:hover {
+            opacity: 0.9;
+            stroke-width: 3px;
+        }
+        
+        .label {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .region-label {
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        .controls {
+            margin-top: 20px;
+            display: flex;
+            gap: 15px;
+        }
+        
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+        
+        #interact-btn {
+            background-color: #4a90e2;
+            color: white;
+        }
+        
+        #reset-btn {
+            background-color: #f5a623;
+            color: white;
+        }
+        
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        button:active {
+            transform: translateY(0);
+        }
+        
+        .title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .note {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #666;
+            max-width: 700px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class=&quot;container&quot;&gt;
+        &lt;div class=&quot;title&quot;&gt;Chart 7 (Venn)&lt;/div&gt;
+        &lt;div class=&quot;venn-container&quot; id=&quot;venn-diagram&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;controls&quot;&gt;
+            &lt;button id=&quot;interact-btn&quot;&gt;Interactive View&lt;/button&gt;
+            &lt;button id=&quot;reset-btn&quot;&gt;Reset to Original&lt;/button&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;note&quot;&gt;
+            Note that the sizes of circles are usually data driven. For this example, just use arbitrary data.
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;script&gt;
+        // Set up the SVG
+        const width = 700;
+        const height = 600;
+        
+        const svg = d3.select(&quot;#venn-diagram&quot;)
+            .append(&quot;svg&quot;)
+            .attr(&quot;width&quot;, width)
+            .attr(&quot;height&quot;, height);
+        
+        // Define circle centers and radii
+        const circleConfig = {
+            delete: {
+                cx: width * 0.35,
+                cy: height * 0.6,
+                r: 180,
+                color: &quot;#9b7eda&quot;,
+                label: &quot;Delete&quot;,
+                labelX: width * 0.35,
+                labelY: height * 0.6 - 200
+            },
+            replace: {
+                cx: width * 0.5,
+                cy: height * 0.4,
+                r: 160,
+                color: &quot;#d4a76a&quot;,
+                label: &quot;Replace&quot;,
+                labelX: width * 0.5,
+                labelY: height * 0.4 - 180
+            },
+            rewrite: {
+                cx: width * 0.65,
+                cy: height * 0.6,
+                r: 180,
+                color: &quot;#6ac0d4&quot;,
+                label: &quot;Rewrite&quot;,
+                labelX: width * 0.65,
+                labelY: height * 0.6 - 200
+            }
+        };
+        
+        // Define region labels positions
+        const regions = [
+            { id: &quot;I&quot;, x: width * 0.22, y: height * 0.6, label: &quot;I&quot; },
+            { id: &quot;II&quot;, x: width * 0.5, y: height * 0.25, label: &quot;II&quot; },
+            { id: &quot;III&quot;, x: width * 0.78, y: height * 0.6, label: &quot;III&quot; },
+            { id: &quot;IV&quot;, x: width * 0.38, y: height * 0.5, label: &quot;IV&quot; },
+            { id: &quot;V&quot;, x: width * 0.62, y: height * 0.5, label: &quot;V&quot; },
+            { id: &quot;VI&quot;, x: width * 0.35, y: height * 0.7, label: &quot;VI&quot; },
+            { id: &quot;VII&quot;, x: width * 0.5, y: height * 0.6, label: &quot;VII&quot; }
+        ];
+        
+        // Initial draw with animation
+        function drawVenn(animated = true) {
+            // Clear existing elements
+            svg.selectAll(&quot;*&quot;).remove();
+            
+            const duration = animated ? 1000 : 0;
+            
+            // Draw circles with animation
+            Object.values(circleConfig).forEach((circle, i) =&gt; {
+                svg.append(&quot;circle&quot;)
+                    .attr(&quot;class&quot;, &quot;circle&quot;)
+                    .attr(&quot;cx&quot;, circle.cx)
+                    .attr(&quot;cy&quot;, circle.cy)
+                    .attr(&quot;r&quot;, 0)  // Start with radius 0 for animation
+                    .attr(&quot;fill&quot;, circle.color)
+                    .transition()
+                    .duration(duration)
+                    .delay(i * 200)  // Staggered animation
+                    .attr(&quot;r&quot;, circle.r);
+            });
+            
+            // Add labels with animation
+            Object.values(circleConfig).forEach((circle, i) =&gt; {
+                svg.append(&quot;text&quot;)
+                    .attr(&quot;class&quot;, &quot;label&quot;)
+                    .attr(&quot;x&quot;, circle.labelX)
+                    .attr(&quot;y&quot;, circle.labelY)
+                    .attr(&quot;text-anchor&quot;, &quot;middle&quot;)
+                    .attr(&quot;opacity&quot;, 0)  // Start invisible
+                    .text(circle.label)
+                    .transition()
+                    .duration(duration)
+                    .delay(600 + i * 200)  // After circles animate
+                    .attr(&quot;opacity&quot;, 1);
+            });
+            
+            // Add region labels with animation
+            regions.forEach((region, i) =&gt; {
+                svg.append(&quot;text&quot;)
+                    .attr(&quot;class&quot;, &quot;region-label&quot;)
+                    .attr(&quot;x&quot;, region.x)
+                    .attr(&quot;y&quot;, region.y)
+                    .attr(&quot;text-anchor&quot;, &quot;middle&quot;)
+                    .attr(&quot;opacity&quot;, 0)  // Start invisible
+                    .attr(&quot;fill&quot;, &quot;#333&quot;)
+                    .text(region.label)
+                    .transition()
+                    .duration(duration)
+                    .delay(1200 + i * 100)  // After main labels
+                    .attr(&quot;opacity&quot;, 1);
+            });
+        }
+        
+        // Create interactive view with different arrangement
+        function interactiveView() {
+            // New positions for interactive mode
+            const interactivePositions = {
+                delete: { cx: width * 0.25, cy: height * 0.5, r: 160 },
+                replace: { cx: width * 0.5, cy: height * 0.5, r: 160 },
+                rewrite: { cx: width * 0.75, cy: height * 0.5, r: 160 }
+            };
+            
+            // Animate circles to new positions
+            svg.selectAll(&quot;.circle&quot;)
+                .data(Object.entries(circleConfig))
+                .transition()
+                .duration(800)
+                .attr(&quot;cx&quot;, d =&gt; interactivePositions[d[0]].cx)
+                .attr(&quot;cy&quot;, d =&gt; interactivePositions[d[0]].cy)
+                .attr(&quot;r&quot;, d =&gt; interactivePositions[d[0]].r);
+            
+            // Update main labels position
+            svg.selectAll(&quot;.label&quot;)
+                .data(Object.entries(circleConfig))
+                .transition()
+                .duration(800)
+                .attr(&quot;x&quot;, d =&gt; interactivePositions[d[0]].cx)
+                .attr(&quot;y&quot;, d =&gt; interactivePositions[d[0]].cy - 180);
+            
+            // New region positions for interactive view
+            const newRegions = [
+                { id: &quot;I&quot;, x: width * 0.15, y: height * 0.5 },
+                { id: &quot;II&quot;, x: width * 0.5, y: height * 0.3 },
+                { id: &quot;III&quot;, x: width * 0.85, y: height * 0.5 },
+                { id: &quot;IV&quot;, x: width * 0.35, y: height * 0.45 },
+                { id: &quot;V&quot;, x: width * 0.65, y: height * 0.45 },
+                { id: &quot;VI&quot;, x: width * 0.35, y: height * 0.55 },
+                { id: &quot;VII&quot;, x: width * 0.5, y: height * 0.6 }
+            ];
+            
+            // Animate region labels to new positions
+            svg.selectAll(&quot;.region-label&quot;)
+                .data(newRegions)
+                .transition()
+                .duration(800)
+                .attr(&quot;x&quot;, d =&gt; d.x)
+                .attr(&quot;y&quot;, d =&gt; d.y)
+                .attr(&quot;font-size&quot;, &quot;16px&quot;);
+        }
+        
+        // Add hover effect for regions
+        function addInteractions() {
+            // Make regions interactive
+            svg.selectAll(&quot;.region-label&quot;)
+                .on(&quot;mouseover&quot;, function(event) {
+                    d3.select(this)
+                        .transition()
+                        .duration(300)
+                        .attr(&quot;font-size&quot;, &quot;18px&quot;)
+                        .attr(&quot;font-weight&quot;, &quot;bold&quot;)
+                        .attr(&quot;fill&quot;, &quot;#e74c3c&quot;);
+                })
+                .on(&quot;mouseout&quot;, function(event) {
+                    d3.select(this)
+                        .transition()
+                        .duration(300)
+                        .attr(&quot;font-size&quot;, &quot;16px&quot;)
+                        .attr(&quot;font-weight&quot;, &quot;500&quot;)
+                        .attr(&quot;fill&quot;, &quot;#333&quot;);
+                });
+            
+            // Add click effect on circles
+            svg.selectAll(&quot;.circle&quot;)
+                .on(&quot;click&quot;, function(event, d) {
+                    d3.select(this)
+                        .transition()
+                        .duration(300)
+                        .attr(&quot;opacity&quot;, 0.5)
+                        .transition()
+                        .duration(300)
+                        .attr(&quot;opacity&quot;, 0.7);
+                });
+        }
+        
+        // Initialize the diagram
+        drawVenn();
+        
+        // Add interactions after initial draw
+        setTimeout(addInteractions, 2000);
+        
+        // Button event listeners
+        document.getElementById(&quot;interact-btn&quot;).addEventListener(&quot;click&quot;, function() {
+            interactiveView();
+            addInteractions();
+        });
+        
+        document.getElementById(&quot;reset-btn&quot;).addEventListener(&quot;click&quot;, function() {
+            drawVenn();
+            setTimeout(addInteractions, 2000);
+        });
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;"
+      ></iframe>
+    </section>
+    
+    <section id="chart5" class="panel">
+      <div class="panel-header">
+        <div class="title">Chart 5 — 55 - .txt</div>
+        <div class="nav">
+          <a href="#chart1">1</a><a href="#chart2">2</a><a href="#chart3">3</a><a href="#chart4">4</a><a href="#chart5">5</a>
+        </div>
+      </div>
+      <iframe
+        title="chart-5"
+        loading="lazy"
+        referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin"
+        srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Cross Validation Accuracy Chart&lt;/title&gt;
+    &lt;script src=&quot;https://d3js.org/d3.v7.min.js&quot;&gt;&lt;/script&gt;
+    &lt;style&gt;
+        body {
+            font-family: &#x27;Arial&#x27;, sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .chart-container {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            margin-bottom: 20px;
+        }
+        
+        .chart-title {
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 25px;
+        }
+        
+        .axis-label {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .bar-group {
+            cursor: pointer;
+        }
+        
+        .bar {
+            rx: 4;
+            ry: 4;
+            transition: all 0.3s ease;
+        }
+        
+        .bar:hover {
+            opacity: 0.9;
+        }
+        
+        .data-label {
+            font-size: 13px;
+            font-weight: 500;
+            text-anchor: middle;
+        }
+        
+        .model-label {
+            font-size: 14px;
+            text-anchor: middle;
+            fill: #333;
+        }
+        
+        .button-container {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        button {
+            background-color: #4a90e2;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s ease;
+        }
+        
+        button:hover {
+            background-color: #357abd;
+            transform: translateY(-2px);
+        }
+        
+        button.reset {
+            background-color: #e74c3c;
+        }
+        
+        button.reset:hover {
+            background-color: #c0392b;
+        }
+        
+        .tooltip {
+            position: absolute;
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-size: 13px;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s;
+            z-index: 100;
+        }
+        
+        .legend {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            gap: 25px;
+        }
+        
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .legend-color {
+            width: 15px;
+            height: 15px;
+            border-radius: 3px;
+        }
+        
+        .legend-text {
+            font-size: 13px;
+            color: #666;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class=&quot;chart-container&quot;&gt;
+        &lt;div class=&quot;chart-title&quot;&gt;Cross Validation Accuracy (%)&lt;/div&gt;
+        &lt;svg id=&quot;chart&quot; width=&quot;800&quot; height=&quot;500&quot;&gt;&lt;/svg&gt;
+        &lt;div class=&quot;legend&quot;&gt;
+            &lt;div class=&quot;legend-item&quot;&gt;
+                &lt;div class=&quot;legend-color&quot; style=&quot;background-color: #4a90e2;&quot;&gt;&lt;/div&gt;
+                &lt;span class=&quot;legend-text&quot;&gt;Primary Metric&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;legend-item&quot;&gt;
+                &lt;div class=&quot;legend-color&quot; style=&quot;background-color: #f39c12;&quot;&gt;&lt;/div&gt;
+                &lt;span class=&quot;legend-text&quot;&gt;Secondary Metric&lt;/span&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;button-container&quot;&gt;
+        &lt;button id=&quot;interact-btn&quot;&gt;Interactive View&lt;/button&gt;
+        &lt;button id=&quot;reset-btn&quot; class=&quot;reset&quot;&gt;Reset to Original&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;tooltip&quot;&gt;&lt;/div&gt;
+
+    &lt;script&gt;
+        // 
+        const data = [
+            { model: &quot;BERT&quot;, primary: 74.4, secondary: 64.8 },
+            { model: &quot;RoBERTa&quot;, primary: 81.9, secondary: 65.5 },
+            { model: &quot;BART&quot;, primary: 73.1, secondary: 63.5 }
+        ];
+
+        // 
+        const margin = { top: 50, right: 50, bottom: 80, left: 80 };
+        const width = 800 - margin.left - margin.right;
+        const height = 500 - margin.top - margin.bottom;
+
+        // SVG
+        const svg = d3.select(&quot;#chart&quot;)
+            .append(&quot;g&quot;)
+            .attr(&quot;transform&quot;, `translate(${margin.left}, ${margin.top})`);
+
+        // 
+        const xScale = d3.scaleBand()
+            .domain(data.map(d =&gt; d.model))
+            .range([0, width])
+            .padding(0.4);
+
+        const yScale = d3.scaleLinear()
+            .domain([0, 100])
+            .range([height, 0]);
+
+        // 
+        const xAxis = d3.axisBottom(xScale)
+            .tickSize(0);
+
+        const yAxis = d3.axisLeft(yScale)
+            .ticks(5)
+            .tickSize(-width)
+            .tickFormat(d =&gt; d + &quot;%&quot;);
+
+        // SVG
+        svg.append(&quot;g&quot;)
+            .attr(&quot;class&quot;, &quot;x-axis&quot;)
+            .attr(&quot;transform&quot;, `translate(0, ${height})`)
+            .call(xAxis)
+            .selectAll(&quot;text&quot;)
+            .attr(&quot;class&quot;, &quot;model-label&quot;)
+            .attr(&quot;y&quot;, 10)
+            .attr(&quot;dy&quot;, &quot;.3em&quot;);
+
+        svg.append(&quot;g&quot;)
+            .attr(&quot;class&quot;, &quot;y-axis&quot;)
+            .call(yAxis)
+            .selectAll(&quot;.tick line&quot;)
+            .attr(&quot;stroke&quot;, &quot;#e0e0e0&quot;);
+
+        // Y
+        svg.append(&quot;text&quot;)
+            .attr(&quot;class&quot;, &quot;axis-label&quot;)
+            .attr(&quot;transform&quot;, &quot;rotate(-90)&quot;)
+            .attr(&quot;y&quot;, -margin.left + 20)
+            .attr(&quot;x&quot;, -height / 2)
+            .attr(&quot;text-anchor&quot;, &quot;middle&quot;)
+            .text(&quot;Accuracy (%)&quot;);
+
+        // 
+        const barPadding = 0.15;
+        const barWidth = (xScale.bandwidth() * (1 - barPadding)) / 2;
+
+        // 
+        function drawOriginalChart() {
+            // 
+            svg.selectAll(&quot;.bar-group&quot;).remove();
+            
+            // 
+            const barGroups = svg.selectAll(&quot;.bar-group&quot;)
+                .data(data)
+                .enter()
+                .append(&quot;g&quot;)
+                .attr(&quot;class&quot;, &quot;bar-group&quot;)
+                .attr(&quot;transform&quot;, d =&gt; `translate(${xScale(d.model)}, 0)`);
+
+            // 
+            barGroups.append(&quot;rect&quot;)
+                .attr(&quot;class&quot;, &quot;bar primary-bar&quot;)
+                .attr(&quot;x&quot;, 0)
+                .attr(&quot;y&quot;, height)
+                .attr(&quot;width&quot;, barWidth)
+                .attr(&quot;height&quot;, 0)
+                .attr(&quot;fill&quot;, &quot;#4a90e2&quot;)
+                .transition()
+                .duration(1000)
+                .attr(&quot;y&quot;, d =&gt; yScale(d.primary))
+                .attr(&quot;height&quot;, d =&gt; height - yScale(d.primary));
+
+            // 
+            barGroups.append(&quot;rect&quot;)
+                .attr(&quot;class&quot;, &quot;bar secondary-bar&quot;)
+                .attr(&quot;x&quot;, barWidth + xScale.bandwidth() * barPadding)
+                .attr(&quot;y&quot;, height)
+                .attr(&quot;width&quot;, barWidth)
+                .attr(&quot;height&quot;, 0)
+                .attr(&quot;fill&quot;, &quot;#f39c12&quot;)
+                .transition()
+                .duration(1000)
+                .delay(200)
+                .attr(&quot;y&quot;, d =&gt; yScale(d.secondary))
+                .attr(&quot;height&quot;, d =&gt; height - yScale(d.secondary));
+
+            // 
+            barGroups.append(&quot;text&quot;)
+                .attr(&quot;class&quot;, &quot;data-label&quot;)
+                .attr(&quot;x&quot;, barWidth / 2)
+                .attr(&quot;y&quot;, d =&gt; yScale(d.primary) - 10)
+                .attr(&quot;fill&quot;, &quot;#333&quot;)
+                .text(d =&gt; d.primary)
+                .style(&quot;opacity&quot;, 0)
+                .transition()
+                .duration(1000)
+                .delay(400)
+                .style(&quot;opacity&quot;, 1);
+
+            // 
+            barGroups.append(&quot;text&quot;)
+                .attr(&quot;class&quot;, &quot;data-label&quot;)
+                .attr(&quot;x&quot;, barWidth + xScale.bandwidth() * barPadding + barWidth / 2)
+                .attr(&quot;y&quot;, d =&gt; yScale(d.secondary) - 10)
+                .attr(&quot;fill&quot;, &quot;#333&quot;)
+                .text(d =&gt; d.secondary)
+                .style(&quot;opacity&quot;, 0)
+                .transition()
+                .duration(1000)
+                .delay(600)
+                .style(&quot;opacity&quot;, 1);
+
+            // 
+            addInteractions(barGroups);
+        }
+
+        // 
+        function drawInteractiveChart() {
+            // 
+            svg.selectAll(&quot;.bar-group&quot;).remove();
+            
+            // 
+            const barGroups = svg.selectAll(&quot;.bar-group&quot;)
+                .data(data)
+                .enter()
+                .append(&quot;g&quot;)
+                .attr(&quot;class&quot;, &quot;bar-group&quot;)
+                .attr(&quot;transform&quot;, d =&gt; `translate(${xScale(d.model)}, 0)`);
+
+            // 
+            const dataWithDifference = data.map(d =&gt; ({
+                ...d,
+                difference: d.primary - d.secondary
+            }));
+
+            //  - 
+            barGroups.append(&quot;rect&quot;)
+                .attr(&quot;class&quot;, &quot;bar secondary-bar&quot;)
+                .attr(&quot;x&quot;, 0)
+                .attr(&quot;y&quot;, height)
+                .attr(&quot;width&quot;, xScale.bandwidth())
+                .attr(&quot;height&quot;, 0)
+                .attr(&quot;fill&quot;, &quot;#f39c12&quot;)
+                .transition()
+                .duration(800)
+                .attr(&quot;y&quot;, d =&gt; yScale(d.secondary))
+                .attr(&quot;height&quot;, d =&gt; height - yScale(d.secondary));
+
+            //  - （）
+            barGroups.append(&quot;rect&quot;)
+                .attr(&quot;class&quot;, &quot;bar primary-bar&quot;)
+                .attr(&quot;x&quot;, 0)
+                .attr(&quot;y&quot;, d =&gt; yScale(d.secondary))
+                .attr(&quot;width&quot;, xScale.bandwidth())
+                .attr(&quot;height&quot;, 0)
+                .attr(&quot;fill&quot;, &quot;#4a90e2&quot;)
+                .transition()
+                .duration(800)
+                .delay(300)
+                .attr(&quot;y&quot;, d =&gt; yScale(d.primary))
+                .attr(&quot;height&quot;, d =&gt; yScale(d.secondary) - yScale(d.primary));
+
+            // 
+            barGroups.append(&quot;text&quot;)
+                .attr(&quot;class&quot;, &quot;data-label&quot;)
+                .attr(&quot;x&quot;, xScale.bandwidth() / 2)
+                .attr(&quot;y&quot;, d =&gt; yScale(d.primary) - 10)
+                .attr(&quot;fill&quot;, &quot;#333&quot;)
+                .text(d =&gt; `Total: ${d.primary}`)
+                .style(&quot;opacity&quot;, 0)
+                .transition()
+                .duration(800)
+                .delay(600)
+                .style(&quot;opacity&quot;, 1);
+
+            // 
+            barGroups.append(&quot;text&quot;)
+                .attr(&quot;class&quot;, &quot;data-label&quot;)
+                .attr(&quot;x&quot;, xScale.bandwidth() / 2)
+                .attr(&quot;y&quot;, d =&gt; (yScale(d.primary) + yScale(d.secondary)) / 2)
+                .attr(&quot;fill&quot;, &quot;white&quot;)
+                .text(d =&gt; `+${d.primary - d.secondary}`)
+                .style(&quot;opacity&quot;, 0)
+                .transition()
+                .duration(800)
+                .delay(800)
+                .style(&quot;opacity&quot;, 1);
+
+            // 
+            addInteractions(barGroups);
+        }
+
+        // 
+        function addInteractions(barGroups) {
+            const tooltip = d3.select(&quot;.tooltip&quot;);
+
+            barGroups
+                .on(&quot;mouseover&quot;, function(event, d) {
+                    //  tooltip
+                    tooltip.html(`
+                        &lt;strong&gt;${d.model}&lt;/strong&gt;&lt;br&gt;
+                        Primary: ${d.primary}%&lt;br&gt;
+                        Secondary: ${d.secondary}%&lt;br&gt;
+                        Difference: ${(d.primary - d.secondary).toFixed(1)}%
+                    `)
+                    .style(&quot;opacity&quot;, 1)
+                    .style(&quot;left&quot;, (event.pageX + 10) + &quot;px&quot;)
+                    .style(&quot;top&quot;, (event.pageY - 20) + &quot;px&quot;);
+
+                    // 
+                    d3.select(this).selectAll(&quot;.bar&quot;)
+                        .transition()
+                        .duration(300)
+                        .attr(&quot;stroke&quot;, &quot;#333&quot;)
+                        .attr(&quot;stroke-width&quot;, 2);
+                })
+                .on(&quot;mousemove&quot;, function(event) {
+                    //  tooltip
+                    tooltip.style(&quot;left&quot;, (event.pageX + 10) + &quot;px&quot;)
+                        .style(&quot;top&quot;, (event.pageY - 20) + &quot;px&quot;);
+                })
+                .on(&quot;mouseout&quot;, function() {
+                    //  tooltip
+                    tooltip.style(&quot;opacity&quot;, 0);
+
+                    // 
+                    d3.select(this).selectAll(&quot;.bar&quot;)
+                        .transition()
+                        .duration(300)
+                        .attr(&quot;stroke&quot;, &quot;none&quot;);
+                })
+                .on(&quot;click&quot;, function(event, d) {
+                    // 
+                    const detailText = svg.append(&quot;text&quot;)
+                        .attr(&quot;class&quot;, &quot;detail-text&quot;)
+                        .attr(&quot;x&quot;, width / 2)
+                        .attr(&quot;y&quot;, height / 2)
+                        .attr(&quot;text-anchor&quot;, &quot;middle&quot;)
+                        .attr(&quot;fill&quot;, &quot;#333&quot;)
+                        .attr(&quot;font-size&quot;, &quot;16px&quot;)
+                        .attr(&quot;font-weight&quot;, &quot;bold&quot;)
+                        .text(`${d.model}: Primary ${d.primary}%, Secondary ${d.secondary}%`)
+                        .style(&quot;opacity&quot;, 0)
+                        .style(&quot;pointer-events&quot;, &quot;none&quot;);
+
+                    detailText.transition()
+                        .duration(500)
+                        .style(&quot;opacity&quot;, 1)
+                        .attr(&quot;font-size&quot;, &quot;18px&quot;)
+                        .transition()
+                        .duration(1000)
+                        .delay(800)
+                        .style(&quot;opacity&quot;, 0)
+                        .attr(&quot;font-size&quot;, &quot;14px&quot;)
+                        .on(&quot;end&quot;, () =&gt; detailText.remove());
+                });
+        }
+
+        // 
+        drawOriginalChart();
+
+        // 
+        d3.select(&quot;#interact-btn&quot;).on(&quot;click&quot;, function() {
+            this.textContent = &quot;Switch to Grouped View&quot;;
+            drawInteractiveChart();
+        });
+
+        d3.select(&quot;#reset-btn&quot;).on(&quot;click&quot;, function() {
+            d3.select(&quot;#interact-btn&quot;).textContent = &quot;Interactive View&quot;;
+            drawOriginalChart();
+        });
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;"
+      ></iframe>
+    </section>
+    
+  </main>
+  <footer> 5 。，。</footer>
+
+<script>
+(function(){
+  function enhanceIframe(ifr){
+    try{
+      const doc = ifr.contentDocument;
+      if(!doc) return;
+      // 1) CSS for SVG hover interactions
+      const css = `
+        /* Unified hover animations for SVG elements */
+        svg * { transition: all .25s ease; }
+        svg .data-point, svg circle { filter: drop-shadow(0 2px 4px rgba(0,0,0,.12)); }
+        svg .data-point:hover, svg circle:hover { r: calc((attr(r number) + 3)); filter: drop-shadow(0 6px 14px rgba(0,0,0,.22)); }
+        svg path, svg line, svg rect { transition: transform .25s ease, opacity .25s ease, stroke-width .2s ease, filter .25s ease; }
+        svg path:hover { stroke-width: calc((attr(stroke-width number, 2)) + 1); filter: drop-shadow(0 6px 16px rgba(0,0,0,.18)); }
+        svg rect:hover { transform-box: fill-box; transform-origin: 50% 50%; transform: scale(1.035); filter: drop-shadow(0 8px 18px rgba(0,0,0,.18)); }
+        svg line:hover { stroke-width: calc((attr(stroke-width number, 1)) + 1); }
+        svg text { transition: fill .2s ease, font-size .2s ease; }
+        svg text:hover { fill: #60a5fa; }
+        /* fallback glow filter */
+        svg defs:not(:has(#hoverGlow))::after{ content:''; }
+      `;
+      const style = doc.createElement('style');
+      style.textContent = css;
+      (doc.head || doc.documentElement).appendChild(style);
+
+      // 2) Ensure a glow filter exists for optional use
+      const svgEl = doc.querySelector('svg');
+      if(svgEl){
+        let defs = svgEl.querySelector('defs');
+        if(!defs){ defs = doc.createElementNS('http://www.w3.org/2000/svg','defs'); svgEl.insertBefore(defs, svgEl.firstChild); }
+        if(!doc.getElementById('hoverGlow')){
+          const filter = doc.createElementNS('http://www.w3.org/2000/svg','filter');
+          filter.setAttribute('id','hoverGlow');
+          filter.innerHTML = '<feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>';
+          defs.appendChild(filter);
+        }
+      }
+
+      // 3) Chart.js plugin for canvas hover (shadow + radius ease-in-out)
+      const hasChart = (doc.defaultView && doc.defaultView.Chart);
+      const script = doc.createElement('script');
+      script.type = 'text/javascript';
+      script.text = `
+        (function(){
+          if(!window.Chart) return;
+          const HoverFX = {
+            id: 'hoverfx',
+            afterEvent(chart, args){
+              const e = args.event;
+              if(!e) return;
+              const active = chart.getActiveElements();
+              const ctx = chart.ctx;
+              if(active && active.length){
+                chart.$hovering = true;
+              } else {
+                chart.$hovering = false;
+              }
+            },
+            beforeDatasetsDraw(chart, args, pluginOptions){
+              const ctx = chart.ctx;
+              if(chart.$hovering){
+                ctx.save();
+                ctx.shadowColor = 'rgba(0,0,0,.25)';
+                ctx.shadowBlur = 16;
+                ctx.shadowOffsetY = 8;
+              }
+            },
+            afterDatasetsDraw(chart){
+              const ctx = chart.ctx;
+              if(chart.$hovering){
+                ctx.restore();
+              }
+            }
+          };
+          if(!Chart.registry.plugins.get('hoverfx')){
+            Chart.register(HoverFX);
+          }
+          // Soften default hover transitions for points
+          if(chart && chart.options){
+            // no-op: we cannot access the instance here reliably
+          }
+        })();
+      `;
+      (doc.body || doc.documentElement).appendChild(script);
+
+      // 4) Canvas cursor & smoothness
+      doc.querySelectorAll('canvas').forEach(cv=>{
+        cv.style.transition = 'filter .2s ease, transform .2s ease';
+        cv.addEventListener('mousemove', ()=>{ cv.style.filter='drop-shadow(0 10px 24px rgba(0,0,0,.18))'; cv.style.cursor='crosshair'; });
+        cv.addEventListener('mouseleave', ()=>{ cv.style.filter='none'; cv.style.cursor='default'; });
+      });
+
+      // 5) SVG cursor hints
+      doc.querySelectorAll('svg .data-point, svg rect, svg path, svg line').forEach(el=>{
+        el.style.cursor = 'pointer';
+      });
+
+    }catch(err){ /* ignore per-iframe errors */ }
+  }
+
+  function init(){
+    const iframes = document.querySelectorAll('iframe');
+    iframes.forEach(ifr=>{
+      if (ifr.contentDocument && ifr.contentDocument.readyState === 'complete'){
+        enhanceIframe(ifr);
+      } else {
+        ifr.addEventListener('load', ()=> enhanceIframe(ifr), { once: true });
+      }
+    });
+  }
+
+  if(document.readyState === 'complete' || document.readyState === 'interactive'){
+    init();
+  } else {
+    document.addEventListener('DOMContentLoaded', init, { once: true });
+  }
+})();
+</script>
+
+</body>
+</html>
